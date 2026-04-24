@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIRKHANYM FASHION STORE</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* MENU */
+nav {
+    background: #222;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    background: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    color: white;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 40px;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* WEATHER */
+.weather {
+    text-align: center;
+}
+
+.city {
+    font-size: 22px;
+    color: gray;
+}
+
+.temp {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.desc {
+    font-size: 20px;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 15px 0 10px;
+}
+
+.product p {
+    margin-bottom: 10px;
+}
+
+.product button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: gold;
+    color: black;
+}
+
+/* NEWS */
+.news-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.news-item small {
+    color: gray;
+}
+
+/* CURRENCY */
+.currency-item {
+    padding: 8px 0;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .temp {
+        font-size: 45px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    👗 BIRKHANYM FASHION STORE
+</header>
+
+<nav>
+    <a href="#">Басты бет</a>
+    <a href="#">Киімдер</a>
+    <a href="#">Жаңалықтар</a>
+    <a href="#">Ауа райы</a>
+    <a href="#">Байланыс</a>
+</nav>
+
+<div class="hero">
+    <h1>Стиль — сенің таңдауың ✨</h1>
+</div>
+
+<div class="container">
+
+<!-- 🌤 АУА РАЙЫ -->
+<div class="card">
+    <h2>🌤 Ауа райы</h2>
+    <div class="weather">
+        <div class="city">Қызылорда</div>
+        <div class="temp">20°</div>
+        <div class="desc">☀️ Күн ашық</div>
+    </div>
+</div>
+
+<!-- 👗 КИІМДЕР -->
+<div class="card">
+    <h2>🔥 Танымал киімдер</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+            <h3>Футболка</h3>
+            <p>Бағасы: 8 500 ₸</p>
+            <button>Сатып алу</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+            <h3>Джинсы</h3>
+            <p>Бағасы: 15 000 ₸</p>
+            <button>Сатып алу</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b">
+            <h3>Куртка</h3>
+            <p>Бағасы: 22 000 ₸</p>
+            <button>Сатып алу</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- 📰 ЖАҢАЛЫҚТАР -->
+<div class="card">
+    <h2>📰 Жаңалықтар</h2>
+    <div id="news"></div>
+</div>
+
+<!-- 💱 ВАЛЮТА -->
+<div class="card">
+    <h2>💱 Валюта бағамы</h2>
+    <div id="currency"></div>
+</div>
+
+</div>
+
+<footer>
+    © 2026 BIRKHANYM FASHION STORE | Барлық құқық қорғалған
+</footer>
+
+<script>
+// NEWS
+let newsList = [
+{
+title: "Қызылордада TikTok арқылы тыйым салынған вейптерді сатып, тұтынушыларды алдаған тұрғын анықталды.",
+source: "Қылмыс"
+},
+{
+title: "Облыстық полиция департаменті арнайы жұмыс тобын құрып, кең көлемді рейдтер жүргізуде.",
+source: "Полиция"
+},
+{
+title: "Жастар кеңесінде интернет-алаяқтыққа қарсы іс-қимыл мәселелері талқыланды.",
+source: "Қоғам"
+}
+];
+
+function showNews() {
+    let div = document.getElementById("news");
+    div.innerHTML = "";
+
+    newsList.forEach(n => {
+        div.innerHTML += `
+        <div class="news-item">
+            <b>${n.title}</b><br>
+            <small>📌 ${n.source}</small>
+        </div>`;
+    });
+}
+
+showNews();
+
+// CURRENCY
+let rates = {
+    USD: 480,
+    EUR: 520,
+    RUB: 5.2
+};
+
+document.getElementById("currency").innerHTML =
+`
+<div class="currency-item">💵 USD: ${rates.USD} KZT</div>
+<div class="currency-item">💶 EUR: ${rates.EUR} KZT</div>
+<div class="currency-item">💴 RUB: ${rates.RUB} KZT</div>
+`;
+</script>
+
+</body>
+</html>
